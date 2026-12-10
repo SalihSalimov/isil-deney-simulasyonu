@@ -49,7 +49,7 @@ Deney 1, m = 1 kg ve ΔT = 10 °C için:
 
 ```
 ========== DENEY TUTANAGI ==========
-Muhendis : Solikh Salimov
+Muhendis : SOLIKH SALIMOV
 Sicil No : 12345
 Deney 1  : Isi Miktari (m = 1.00 kg, dT = 10.00 C)
 ------------------------------------
@@ -94,4 +94,4 @@ Yorum    : Q pozitif, cisim isi aldi (isindi).
 
 ## Hazırlayan
 
-Solıkh Salımov
+SOLIKH SALIMOV
