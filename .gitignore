@@ -1,0 +1,5 @@
+lab
+*.exe
+*.pdf
+rapor_kaynak/
+.DS_Store
